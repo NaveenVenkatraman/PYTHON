@@ -1,0 +1,7 @@
+number = int(input("Enter the Number : "))
+for i in range(1,101):
+    
+    if(i%5!=0):
+        print(i,end=" ")
+    if(number == i):
+            break
