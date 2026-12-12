@@ -1,0 +1,11 @@
+t1 = ()
+t2 = (1,2,3,4,5)
+t3=(1,3.4,"Naveen",True)
+t4 = (1,2,3,(5,4,0))
+t5 = (9,8,7,[1,2,3])
+
+print(t1)
+print(t2)
+print(t3)
+print(t4)
+print(t5)

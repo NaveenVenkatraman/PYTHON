@@ -1,0 +1,6 @@
+tuple = (10, 20, 30, 40, 50, 60, 70, 80)
+print("Tuple [2:7] ",tuple[2:7])
+print("Tuple [0:len(tuple)] ",tuple[0:len(tuple)])
+print("Tuple [:5] ",tuple[:5])
+print("Tuple [2:] ",tuple[2:])
+print("Tuple [5:2] ",tuple[5:2])
