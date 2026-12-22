@@ -1,15 +1,21 @@
-try:
-    a = int(input("Enter first number: "))
-    b = int(input("Enter second number: "))
+entries = input("Enter the entries: ").split(",")
 
-    result = a / b
-    print("Result:", result)
+valid_order = 0
 
-except ValueError:
-    print("Error: Invalid integer")
+for item in entries:
+    try:
+        quantity = int(item.strip())
 
-except ZeroDivisionError:
-    print("Error: Cannot divide by zero")
+        if quantity < 1 or quantity > 10:
+            raise ArithmeticError("Invalid range")
 
-finally:
-    print("Attempt completed")
+        print(item.strip(), ": Valid Order")
+        valid_order += 1
+
+    except ValueError:
+        print(item.strip(), ": Invalid Input")
+
+    except ArithmeticError:
+        print(item.strip(), ": Invalid Range")
+
+print("Valid Orders:", valid_order)
