@@ -1,5 +1,4 @@
-# Q10: CSV summary as a package (main.py)
-# Run this from the project folder.
+
 import session_tools.reader
 import session_tools.totals
 

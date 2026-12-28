@@ -1,4 +1,4 @@
-# Q7: shared shipping rules
+
 BASE_FEE = 40
 
 

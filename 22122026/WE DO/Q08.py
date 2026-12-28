@@ -1,4 +1,4 @@
-# Q8: Build a regular package (main.py)
+
 import library_tools.loans
 import library_tools.members
 
